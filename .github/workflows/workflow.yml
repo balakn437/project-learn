@@ -1,0 +1,10 @@
+name: Cusotm Workflow
+
+on: workflow_dispatch
+
+jobs:
+  Welcome-Job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome
+        run: echo "Welcome to Github Actions"
